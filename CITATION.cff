@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the preprint."
+type: dataset
+title: "Verification materials for Minimum dissipation for a reversible binary signal. A strict gap between exact and approximate realization"
+authors:
+  - family-names: Wang
+    given-names: Zhonghan
+    orcid: "https://orcid.org/0009-0005-0318-3804"
+version: "1.0.0"
+date-released: 2026-12-27
+repository-code: "https://github.com/Wangzhonghan311/minimum-dissipation"
+preferred-citation:
+  type: unpublished
+  title: "Minimum dissipation for a reversible binary signal. A strict gap between exact and approximate realization"
+  authors:
+    - family-names: Wang
+      given-names: Zhonghan
+      orcid: "https://orcid.org/0009-0005-0318-3804"
+  year: 2026
+  url: "https://wangzhonghan311.github.io/research/minimum-dissipation/"
