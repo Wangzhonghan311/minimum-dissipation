@@ -2,7 +2,7 @@
 
 [Zhonghan Wang](https://orcid.org/0009-0005-0318-3804) · Preprint v1.0.0 · 27 December 2026
 
-[Research page](https://wangzhonghan311.github.io/research/minimum-dissipation/) · [Hexagon 2612.08559v1](https://hexagonmath.org/2612.08559v1)
+[Research page](https://wangzhonghan311.github.io/research/minimum-dissipation/) · [Hexagon 2612.08559v1](https://hexagonmath.org/2612.08559v1) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25663807)
 
 [Read the paper](paper/minimum-dissipation.pdf) · [LaTeX source](paper/main.tex) · [Verification guide](verification/README.md)
 
